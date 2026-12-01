@@ -12,17 +12,8 @@
   <script src="../js/modelo.js?v=2" defer></script>
 </head>
 <body>
-  <aside class="sidebar">
-    <a class="brand" href="dashboard.html"><img src="../static/logo.png" alt=""><span><b>Omni IA</b><small>SUPPORT &amp; ACESSIBILIDADE</small></span></a>
-    <div class="side-label">MENU PRINCIPAL</div>
-    <nav class="side-nav" aria-label="Navegação principal">
-      <a href="dashboard.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
-      <a href="resumo.html"><i class="fa-solid fa-table-list"></i> Resumo de dados</a>
-      <a href="chat.html"><i class="fa-solid fa-comments"></i> Omni IA (chat)</a>
-      <a class="active" href="modelo.html" aria-current="page"><i class="fa-solid fa-diagram-project"></i> Modelo de IA</a>
-    </nav>
-    <div class="sidebar-bottom"><span class="status-dot"></span><span>Árvore de Decisão experimental</span></div>
-  </aside>
+  <!-- MENU VAZIO: O script preenche ele -->
+  <aside class="sidebar"></aside>
 
   <main class="main-content">
     <header class="topbar">
@@ -53,5 +44,8 @@
     </section>
     <footer>Omni IA Support · Modelo de IA · scikit-learn</footer>
   </main>
+
+  <!-- CHAMA O MENU -->
+  <script src="../js/menu.js" defer></script>
 </body>
 </html>
